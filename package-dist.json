@@ -1,0 +1,25 @@
+{
+  "name": "office-addin-taskpane-sso-js",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@azure/msal-browser": "^2.28.1",
+    "cookie-parser": "^1.4.6",
+    "core-js": "^3.36.0",
+    "dotenv": "^8.2.0",
+    "express": "4.21.2",
+    "form-urlencoded": "3.0.0",
+    "http-errors": "~1.6.3",
+    "jquery": "^3.5.1",
+    "jsonwebtoken": "9.0.0",
+    "jwks-rsa": "2.1.4",
+    "morgan": "1.9.1",
+    "node-fetch": "^2.6.1",
+    "office-addin-sso": "^3.0.4",
+    "regenerator-runtime": "^0.14.1",
+    "webpack-node-externals": "^3.0.0"
+  },
+  "scripts": {
+    "start": "node middletier.js"
+  }
+}
